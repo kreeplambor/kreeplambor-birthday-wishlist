@@ -1,0 +1,19 @@
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+~$*
+
+# Локальные файлы агентов и служебные материалы
+AGENTS.md
+CLAUDE.md
+plan.md
+todo.md
+.opencode/
+.claude/
+.cursor/
+.windsurf/
+.github/copilot-instructions.md
+_viewport-test.html

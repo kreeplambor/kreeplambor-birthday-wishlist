@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Вишлист">
+  <rect width="64" height="64" rx="14" fill="#8a5a3b"/>
+  <rect x="14" y="28" width="36" height="24" rx="5" fill="#fffdfa"/>
+  <rect x="12" y="22" width="40" height="12" rx="4" fill="#f3e6dc"/>
+  <rect x="29" y="22" width="6" height="30" fill="#d59a6b"/>
+  <path d="M32 22c-8 0-11-4-11-7s5-5 8-2c2 2 3 5 3 9zm0 0c8 0 11-4 11-7s-5-5-8-2c-2 2-3 5-3 9z" fill="#f3e6dc"/>
+</svg>
