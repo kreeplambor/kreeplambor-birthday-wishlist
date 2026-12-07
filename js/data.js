@@ -27,7 +27,7 @@ window.WISHLIST_DATA = {
           "currency": "RUB"
         },
         {
-          "store": "АлиЭкспрес",
+          "store": "АлиЭкспресс",
           "url": "https://aliexpress.ru/item/1005012267977618.html?spm=a2g2w.favourites.0.0.2b474aa6hMaKUR&sku_id=12000057944468868",
           "price": 714,
           "currency": "RUB"
