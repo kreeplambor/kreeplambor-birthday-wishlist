@@ -541,8 +541,14 @@ html[data-theme="light"] .site-header__logo {
   }
 
   .gift-card {
-    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
     align-items: start;
+  }
+}
+
+@media (min-width: 64em) {
+  .gift-card {
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
   }
 }
 
