@@ -30,6 +30,7 @@ js/data.js          content: updatedAt and items
 js/core.js          validation, formatting, card assembly
 js/theme.js         theme before first render and toggle
 js/app.js           list and accordion for the public page
+js/snow.js          decorative snow on canvas and its config
 js/editor.js        editor state, forms, preview, export
 images/             product images and placeholder.svg
 logo.png            logo in the header
@@ -123,6 +124,12 @@ The export file sets `updatedAt` automatically; if you edit `js/data.js` manuall
 - In a private window or when storage is unavailable, the theme works during the current session.
 - Reset the selection by deleting `wishlist-theme` in DevTools.
 
+## Snow
+
+- The public page has decorative snow made of `*` symbols: the canvas layer is fixed to the viewport, so scrolling does not move it.
+- The layer does not capture clicks, is hidden from screen readers, and does not affect layout. With `prefers-reduced-motion: reduce` the snowflakes are static.
+- Enablement, count and sizes (in `em`) are set in `CONFIG` in `js/snow.js`: the snow runs only with `animation: "snow"`; `"none"` and any other value disable it.
+
 ## CSS and scaling
 
 The base font size is not fixed: `html { font-size: 100% }`, `body { font-size: 1rem }`. All sizes — margins, borders, radii, shadows, container, focus, and interactive targets — are set in `rem`/`em`. Flexible sections use `%` and `fr`. CSS contains no `px` values; breakpoints are defined in `em`. Therefore, when you increase the browser's base font size, the interface scales as a whole.
@@ -173,6 +180,7 @@ Updating GitHub Pages may take a few minutes because of caching. If needed, perf
 - keyboard navigation: `Tab`, `Enter`, `Space`, visible focus, closed panels are inaccessible;
 - Light and Dark themes, theme selection persists, no flash;
 - `prefers-reduced-motion` turns off animations;
+- snow does not capture clicks, does not move on scroll, and is static with `prefers-reduced-motion`;
 - base font sizes of 150% and 200% do not break layout;
 - `css/*.css` contains no `px`;
 - replacing `data.js` through the editor produces a valid file and correct `git diff`.
