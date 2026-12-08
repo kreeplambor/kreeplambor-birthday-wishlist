@@ -7,7 +7,6 @@
   if (!list) return;
 
   var emptyState = document.getElementById("wishlist-empty");
-  var updatedElement = document.getElementById("wishlist-updated");
   var openId = null;
 
   if (!Core) {
@@ -19,7 +18,6 @@
   }
 
   var validated = Core.validateData(window.WISHLIST_DATA);
-  updateFooter(validated.updatedAt);
 
   if (!validated.items.length) {
     if (emptyState) emptyState.hidden = false;
@@ -113,11 +111,4 @@
     else openItem(id);
   }
 
-  function updateFooter(isoDate) {
-    if (!updatedElement) return;
-    var formatted = Core.formatDate(isoDate);
-    updatedElement.textContent = formatted
-      ? "Цены указаны на " + formatted + " и могут измениться на сайте магазина."
-      : "Цены указаны на дату обновления и могут измениться на сайте магазина.";
-  }
 })();

@@ -17,7 +17,7 @@ Public page: https://kreeplambor.github.io/kreeplambor-birthday-wishlist/
 
 ## License
 
-This project is released under the [MIT License](LICENSE).
+This project is released under the [MIT License](LICENSE). The humorous “No rights reserved” line in the footer does not change the license terms.
 
 ## Structure
 
@@ -42,7 +42,7 @@ robots.txt          noindex
 
 ## Local viewing
 
-Open `index.html` or `editor.html` by double-clicking. All paths are relative, so no local server is required. The page also works offline except for links to stores.
+Open `index.html` or `editor.html` by double-clicking. All paths are relative, so no local server is required. The page also works offline except for links to stores and GitHub.
 
 If your browser restricts local files, run a simple static server from the project folder and open the page at `http://localhost`.
 
@@ -78,14 +78,14 @@ Rules:
 - `currency` — three Latin letters, defaults to `RUB`;
 - `updatedAt` — date in `YYYY-MM-DD` format.
 
-The project currently contains ten items; the photos live in `images/` (JPEG and WebP), with Latin filenames. Alt text matches the item title.
+Product photos live in `images/` (JPEG, PNG, and WebP), with filenames in Latin letters, digits, and hyphens. Alt text matches the item title. The README does not state a specific number of items: the current list is always in `js/data.js`.
 
 ### Images
 
-For real products use WebP (JPEG is also acceptable):
+For real products use WebP (JPEG and PNG are also acceptable):
 
 - 4:3 aspect ratio is recommended for consistency; any proportions are shown in full without cropping;
-- 800–1200 px on the long side — file size, not CSS;
+- 800–1200 px on the long side is preferred — file size, not CSS; smaller photos are also acceptable;
 - under 200 KB per image;
 - filenames in Latin, digits and hyphens;
 - files must be placed in `images/` beforehand; the editor cannot upload images;
@@ -93,7 +93,7 @@ For real products use WebP (JPEG is also acceptable):
 
 If a file is not found, the card shows `images/placeholder.svg` while keeping its `alt` text.
 
-The current `images/` folder contains 1:1 and 3:4 photos, so expanded cards have different heights. This is acceptable. If you want uniform height, prepare 4:3 files.
+The current `images/` folder contains photos of different proportions — mostly 1:1 and 3:4, plus one panoramic image around 2.3:1. So expanded cards have different heights. This is acceptable. If you want uniform height, prepare 4:3 files.
 
 ## Editor
 
@@ -114,7 +114,7 @@ The current `images/` folder contains 1:1 and 3:4 photos, so expanded cards have
 4. Replace `js/data.js`, make a commit and push.
 5. Open the published page and confirm the update.
 
-The export file sets `updatedAt` automatically; if you edit `js/data.js` manually, update the date yourself.
+The export file sets `updatedAt` automatically; if you edit `js/data.js` manually, update the date yourself. The public page does not display the date: it stays in the data and is validated on load.
 
 ## Dark mode
 

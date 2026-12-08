@@ -544,14 +544,14 @@ html[data-theme="light"] .site-header__logo {
 
 .footer-copy {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
   text-align: center;
 }
 
 .github-link {
-  position: absolute;
-  top: 50%;
-  right: 1.25rem;
   display: grid;
+  flex: 0 0 auto;
   width: 3rem;
   aspect-ratio: 1;
   place-items: center;
@@ -559,7 +559,6 @@ html[data-theme="light"] .site-header__logo {
   background-color: transparent;
   color: var(--color-muted);
   text-decoration: none;
-  transform: translateY(-50%);
   transition: background-color var(--duration-content);
 }
 

@@ -142,7 +142,7 @@ window.WISHLIST_DATA = {
     {
       "id": "gift-6ue4h",
       "title": "Тканевая изолента",
-      "image": "images/56496m+.jpg",
+      "image": "images/fabric-tape.jpg",
       "imageAlt": "Тканевая изолента",
       "description": "Очень полезная штука",
       "links": [
